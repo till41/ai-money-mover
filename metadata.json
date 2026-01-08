@@ -1,0 +1,8 @@
+{
+  "name": "AI Money Movers - Sovereign OS",
+  "description": "Premium-Plattform zur Erschaffung und Monetarisierung von AI-Influencern mit Oracle-Intelligence und Director-Engine.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
